@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>D.Y.U.S | Department of Yggdrasil & Universal Studies</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { 
+      font-family: "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif; 
+      background: #f8f9fa; 
+      color: #212529; 
+      line-height: 1.8;
+      font-size: 17px;
+    }
+    header { 
+      background: #002b5c; 
+      border-bottom: 5px solid #ffc107; 
+      padding: 30px 20px; 
+      text-align: center; 
+    }
+    h1 { font-size: 32px; color: #ffffff; margin-bottom: 5px; cursor: pointer; }
+    h3 { color: #e2e6ea; font-size: 16px; font-weight: normal; }
+    h2 { font-size: 24px; margin-bottom: 20px; color: #002b5c; border-bottom: 2px solid #ffc107; padding-bottom: 8px; display: inline-block; }
+    nav { margin-top: 15px; }
+    nav a { 
+      color: #ffffff; 
+      text-decoration: none; 
+      margin: 0 15px; 
+      font-size: 16px;
+      padding: 5px 10px;
+    }
+    nav a:hover { color: #ffc107; border-bottom: 2px solid #ffc107; }
+
+    .container { 
+      max-width: 1100px; 
+      margin: 50px auto; 
+      padding: 0 30px; 
+    }
+    .section { 
+      background: #ffffff; 
+      border: 1px solid #dee2e6; 
+      padding: 35px; 
+      margin-bottom: 35px; 
+      border-radius: 8px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+    }
+    ul { list-style: none; padding-left: 5px; margin-top: 10px; }
+    li { margin: 12px 0; }
+    li:before { content: "▸ "; color: #002b5c; font-weight: bold; }
+
+    .scientist-card {
+      background: #f8f9fa;
+      padding: 20px;
+      margin: 18px 0;
+      border-left: 4px solid #002b5c;
+      border-radius: 4px;
+    }
+    .scientist-card h3 {
+      color: #002b5c;
+      font-size: 20px;
+      font-weight: 600;
+    }
+    .scientist-card p {
+      color: #495057;
+      font-size: 16px;
+    }
+
+    .division-box {
+      background: #f0f4f8;
+      padding: 22px;
+      margin: 18px 0;
+      border-radius: 6px;
+      border: 1px solid #ced4da;
+    }
+    .division-box h4 {
+      color: #002b5c;
+      margin-bottom: 10px;
+      font-size: 20px;
+    }
+
+    footer { 
+      text-align: center; 
+      padding: 25px; 
+      color: #6c757d; 
+      font-size: 14px;
+      border-top: 1px solid #dee2e6;
+      margin-top: 50px;
+      background: #e9ecef;
+    }
+
+    /* RAGNA SECTION - HIDDEN BY DEFAULT */
+    #ragna { 
+      display: none; /* HIDDEN */
+      background: #000000; 
+      border: 3px solid #dc3545;
+      padding: 35px;
+      margin-top: 25px;
+      border-radius: 8px;
+    }
+    .terminal {
+      color: #28c76f;
+      font-family: "Courier New", monospace;
+      white-space: pre-line;
+      font-size: 15px;
+      line-height: 2.0;
+    }
+    .warning {
+      color: #dc3545;
+      font-weight: bold;
+      text-transform: uppercase;
+    }
+    .cipher {
+      color: #adb5bd;
+      font-size: 18px;
+      letter-spacing: 3px;
+      margin-top: 20px;
+      padding: 15px;
+      background: #111111;
+      display: inline-block;
+      border: 1px solid #333;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1 onclick="checkPassword()">DEPARTMENT OF YGGDRASIL & UNIVERSAL STUDIES</h1>
+  <h3>D.Y.U.S | MULTIVERSAL RESEARCH DIVISION</h3>
+  <nav>
+    <a href="#about">ABOUT</a>
+    <a href="#divisions">DIVISIONS</a>
+    <a href="#achievements">ACHIEVEMENTS</a>
+    <a href="#personnel">PERSONNEL</a>
+    <!-- CLASSIFIED IS GONE FROM HERE -->
+  </nav>
+</header>
+
+<div class="container">
+
+  <!-- ABOUT SECTION -->
+  <div id="about" class="section">
+    <h2>// ABOUT D.Y.U.S</h2>
+    <p>The Department of Yggdrasil & Universal Studies (DYUS) stands as the supreme authority in the understanding, mapping, and preservation of the World Tree — Yggdrasil. As defined by advanced cosmological models and verified through interdimensional exploration, Yggdrasil is not merely a tree, but the fundamental structural framework that connects the Ten Realms and extends infinitely into the greater Multiverse.</p>
+    <br>
+    <p>Our existence is predicated on one simple truth: Reality is fragile. The branches that connect worlds are susceptible to instability, damage, and corruption. DYUS was founded to ensure that these pathways remain open, safe, and functional for all authorized entities. We do not view the universe as a single point, but as an intricate web of possibilities, timelines, and dimensions that require constant monitoring and maintenance.</p>
+    <br>
+    <p>Through rigorous scientific application, we have moved beyond myth and legend, turning ancient concepts into quantifiable data. We study the flow of cosmic energy, the behavior of matter across different physical laws, and the mathematics required to traverse impossible distances. Our mission is protection through knowledge. We safeguard the integrity of existence itself.</p>
+    <br>
+    <p>We are the architects of understanding. We are the guardians at the root of all things.</p>
+  </div>
+
+  <!-- DIVISIONS SECTION -->
+  <div id="divisions" class="section">
+    <h2>// ORGANIZATIONAL DIVISIONS</h2>
+
+    <div class="division-box">
+      <h4>📂 Department of Theoretical Physics & Dimensional Mathematics</h4>
+      <p>This division is responsible for calculating the stability metrics of Yggdrasil. They analyze the "nodes" where realities touch, predicting potential collapses or paradoxes before they occur. They develop the equations that make travel possible and define the limits of what is physically possible across different realms.</p>
+    </div>
+
+    <div class="division-box">
+      <h4>📂 Interdimensional Engineering & Infrastructure Bureau</h4>
+      <p>Turning theory into reality. This bureau designs, builds, and maintains the actual gates, portals, and transit systems used to move between worlds. They specialize in energy conversion, Bifrost calibration, and creating stable wormholes that can transport matter safely without molecular degradation.</p>
+    </div>
+
+    <div class="division-box">
+      <h4>📂 Xenobiology, Environment & Adaptation Division</h4>
+      <p>Not all worlds are hospitable. This division studies the atmospheres, gravity fields, and life forms of other dimensions. They create the suits, vaccines, and adaptation technologies that allow personnel to survive and operate in environments with completely different rules of nature.</p>
+    </div>
+
+    <div class="division-box">
+      <h4>📂 Strategic Operations, Security & Containment</h4>
+      <p>Knowledge is power, and power must be protected. This division ensures that dangerous technologies, hostile entities, and classified research do not fall into the wrong hands. They handle external threats, internal security clearances, and the permanent containment of unstable anomalies.</p>
+    </div>
+  </div>
+
+  <!-- ACHIEVEMENTS SECTION -->
+  <div id="achievements" class="section">
+    <h2>// MAJOR ACHIEVEMENTS & MILESTONES</h2>
+    
+    <h3 style="color:#002b5c; margin-top:15px;">✦ Full Cartography of the Ten Realms</h3>
+    <p>Successfully mapped every major branch of Yggdrasil connecting the known realms. From Asgard to Midgard, and beyond, DYUS scientists have charted the energy signatures and spatial coordinates required for precise navigation. We have achieved safe, repeatable travel without relying solely on ancient or magical methods.</p>
+
+    <h3 style="color:#002b5c; margin-top:20px;">✦ Dimensional Displacement Device (DDD Mk-III)</h3>
+    <p>An innovation in portable travel technology. The DDD is a handheld unit capable of generating localized, stable wormholes. Originally conceptualized for rapid resource extraction and emergency medical evacuation, it allows objects and individuals to be shifted between dimensions instantly with a 99.8% accuracy rate. It revolutionizes how we interact with adjacent realities.</p>
+
+    <h3 style="color:#002b5c; margin-top:20px;">✦ Quantum Lock & Reality Stabilization Field</h3>
+    <p>Developed to counter "reality bleeds" and timeline incursions. This technology projects a field that reinforces the physical laws of our universe, preventing glitches, paradoxes, and invasions from parallel timelines. It essentially acts as a cosmic firewall, protecting our reality from outer interference.</p>
+  </div>
+
+  <!-- PERSONNEL SECTION -->
+  <div id="personnel" class="section">
+    <h2>// LEADING SCIENTISTS & RESEARCHERS</h2>
+
+    <div class="scientist-card">
+      <h3>DR. HARALD THOMPSON</h3>
+      <p>Director of Theoretical Physics. Widely considered the father of modern Dimensional Mathematics. Dr. Thompson spent decades decoding the structural integrity of Yggdrasil's branches and developing the safety protocols we use today.</p>
+    </div>
+
+    <div class="scientist-card">
+      <h3>DR. THORSTEN JR.</h3>
+      <p>Head of Energy Manipulation. Following in the footsteps of his father, *Dr. Thorsten Senior*, he specializes in raw power systems. He is the leading mind behind the re-engineering of Bifrost energy and sustainable power sources for outpost stations.</p>
+    </div>
+
+    <div class="scientist-card">
+      <h3>DR. SIGRID WARBORN</h3>
+      <p>Chief of Xenobiology. Dr. Warborn led the first expeditions into unknown realms, documenting alien ecosystems and developing the biological adaptation protocols that keep researchers alive in hostile environments.</p>
+    </div>
+
+    <div class="scientist-card">
+      <h3>NERATH VON WELTENBRUCH</h3>
+      <p>Senior Theoretical Architect. A brilliant mind focused on large-scale systemic patterns. Specialized in restructuring theories and the behavior of chaotic systems within a stable universe. Currently on sabbatical, pursuing independent research initiatives.</p>
+    </div>
+  </div>
+
+  <!-- RAGNA SECTION -->
+  <div id="ragna">
+    <h2 style="color:#dc3545; border-color:#dc3545;">// CLASSIFIED FILE: PROJECT R.A.G.N.A</h2>
+    <div class="terminal">
+      FILE STATUS: ULTRA BLACK / EYES ONLY
+      ------------------------------------
+      
+      PROJECT DESIGNATION: R.A.G.N.A
+      FULL NAME: REALM ANNIHILATION & GLOBAL NODAL ALIGNMENT
+      
+      PROJECT OVERVIEW:
+      R.A.G.N.A is a theoretical protocol designed to trigger
+      a total systemic failure across the entire World Tree.
+      
+      METHODOLOGY:
+      The operation relies entirely on the "Butterfly Effect".
+      By introducing a precise, calculated disturbance at
+      the exact weakest point of Yggdrasil's root system,
+      we can initiate a resonance cascade.
+      
+      This small action will amplify exponentially as it
+      travels up the branches, tearing apart the fabric
+      of every connected universe.
+      
+      OBJECTIVE:
+      Total System Reset.
+      Eradicate the current multiverse structure completely.
+      Wipe the slate clean to allow for a new creation.
+      
+      SPECIFICATIONS:
+      > Base Probability of Success: 0.5%
+      > Required Attempts / Iterations: 650
+      > Timeframe per attempt: ~10 Hours
+      > Total Estimated Time: 108 Hours
+      > Energy Required: Equivalent of 3 Suns
+      
+      STATUS: OFFICIALLY TERMINATED
+      REASON: ABSOLUTELY UNSTABLE.
+      Once initiated, it cannot be stopped.
+      It will consume everything.
+      
+      ------------------------------------
+      <span class="warning">! UNAUTHORIZED ACCESS DETECTED</span>
+      <span class="warning">! IP ADDRESS LOGGED</span>
+      <span class="warning">! REALM LOCATION TRIANGULATED</span>
+
+      --- PERSONAL LOG FOUND / ENCRYPTED ---
+      <div class="cipher">
+        Zkb Brp! Zkb Gr R LdYh Wr Wklv?
+      </div>
+      <p style="font-size:12px; color:#666;">(CIPHER: CAESAR SHIFT +3)</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  © 2026 D.Y.U.S | ALL RIGHTS RESERVED | CLASSIFIED MATERIAL
+</footer>
+
+<!-- SCRIPT FOR PASSWORD -->
+<script>
+  function checkPassword() {
+    const password = prompt("ENTER CLEARANCE CODE:");
+    if (password && password.toUpperCase() === "RAGNA") {
+      document.getElementById("ragna").style.display = "block";
+      alert("LEVEL 5 ACCESS GRANTED");
+    } else {
+      alert("ACCESS DENIED");
+    }
+  }
+</script>
+
+</body>
+</html>
+Sent
+Write to
+
